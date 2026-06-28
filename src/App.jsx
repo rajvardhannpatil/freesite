@@ -24,6 +24,8 @@ import lotusImg from './assets/lotus.png'
 import logoImg from './assets/logo.png'
 import checkImg from './assets/check.png'
 import whatsappImg from './assets/whatsapp.png'
+import stomachImg from './assets/stomach.png'
+import ebookImg from './assets/ebook.jpg'
 
 /* ── Scroll reveal ── */
 function useReveal() {
@@ -61,7 +63,7 @@ function Navbar() {
             <li><a href="#s2" id="nav-s2">Doctor</a></li>
             <li><a href="#s1" id="nav-s1">एक प्रश्न</a></li>
           </ul>
-          <a href="https://wa.me/919999999999" id="nav-cta" className="nav-btn">💬 Join Free Workshop</a>
+          <a href="https://chat.whatsapp.com/HZS1AqCN3SwIRJRCVajHZ6?s=cl&p=a&ilr=4" target="_blank" rel="noopener noreferrer" id="nav-cta" className="nav-btn">👉 Join Free Workshop</a>
           <button className="nav-ham" id="nav-ham" onClick={() => setOpen(!open)} aria-label="menu">
             <span style={{ transform: open ? 'rotate(45deg) translateY(7px)' : 'none' }} />
             <span style={{ opacity: open ? 0 : 1 }} />
@@ -75,7 +77,7 @@ function Navbar() {
         <a href="#s3" onClick={() => setOpen(false)} id="mob-s3">📚 Live Session</a>
         <a href="#s2" onClick={() => setOpen(false)} id="mob-s2">👨‍⚕️ Doctor</a>
         <a href="#s1" onClick={() => setOpen(false)} id="mob-s1">एक प्रश्न स्वत:ला विचारा</a>
-        <a href="https://wa.me/919999999999" className="mob-cta" id="mob-cta">💬 Join Free Workshop</a>
+        <a href="https://chat.whatsapp.com/HZS1AqCN3SwIRJRCVajHZ6?s=cl&p=a&ilr=4" target="_blank" rel="noopener noreferrer" className="mob-cta" id="mob-cta">👉 Join Free Workshop</a>
       </div>
     </>
   )
@@ -269,6 +271,15 @@ function S2() {
               </p>
             </div>
 
+            <div className="bonus-box fu">
+              <img src={ebookImg} alt="Natural healing guide e-book" style={{ width: '100px', height: '140px', objectFit: 'cover', borderRadius: '6px', flexShrink: 0 }} />
+              <p>
+                आता join करणार्यांना मिळेल एक
+                <span className="highlight">Natural healing guide e-book</span>
+                <span className="sub">(Special bonus)</span>
+              </p>
+            </div>
+
           </div>
 
         </div>
@@ -278,7 +289,7 @@ function S2() {
 }
 
 /* ═══════════════════════════════════════════
-   SECTION 3 — "या 1 तासाच्या Live Session मध्ये तुम्ही शिकाल:"
+   SECTION 3 — "या 2 तासाच्या Live Session मध्ये तुम्ही शिकाल:"
 ═══════════════════════════════════════════ */
 function S3() {
   const items = [
@@ -312,15 +323,11 @@ function S3() {
       title: 'Holistic Practical Guidance',
       sub: '(समग्र आरोग्य मार्गदर्शन )',
     },
-  ]
-  const hols = [
-    { img: healthcareImg, label: 'Holistic health' },
-    { img: brainS1Img, label: 'Mind' },
-    { img: lungsImg, label: 'Breath' },
-    { img: bicepsImg, label: 'Body' },
-    { img: masteryImg, label: 'Relaxation' },
-    { img: lotusImg, label: 'Awareness' },
-    { img: balanceImg, label: 'Balance' },
+    {
+      img: stomachImg, cls: 'b7',
+      title: 'Gut health balance',
+      sub: '( पोटाच्या तक्रारी निवारण उपाय )',
+    },
   ]
   return (
     <section className="s3" id="s3">
@@ -330,7 +337,7 @@ function S3() {
           {/* 1. First section — Title */}
           <div className="fu">
             <div className="s3-title-box">
-              <h2>या 1 तासाच्या Live Session<br />मध्ये तुम्ही शिकाल:</h2>
+              <h2>या 2 तासाच्या Live Session<br />मध्ये तुम्ही शिकाल:</h2>
             </div>
           </div>
 
@@ -355,36 +362,26 @@ function S3() {
                 <strong>Beginners आणि Experienced दोघांसाठी योग्य.</strong>
               </p>
             </div>
-            <div className="hol-strip">
-              <div className="hol-row">
-                {hols.map((h, i) => (
-                  <span key={i} style={{ display: 'contents' }}>
-                    <div className="hol-item">
-                      <div className="hol-circle"><img src={h.img} alt={h.label} style={{ width: '26px', height: '26px', objectFit: 'contain', filter: 'brightness(0) saturate(100%) invert(27%) sepia(40%) saturate(600%) hue-rotate(90deg) brightness(90%)' }} /></div>
-                      <span>{h.label}</span>
-                    </div>
-                    {i < hols.length - 1 && i !== 3 && <span className="hol-sep">+</span>}
-                  </span>
-                ))}
+
+            <div className="combined-hour-box">
+              <div className="ch-row-1">
+                <div className="hour-ring">
+                  <span className="hr-num">2</span>
+                  <span className="hr-lbl">HOUR</span>
+                </div>
+                <p>
+                  स्वत:साठी फक्त 2 तास द्या...<br />
+                  कारण शांत मन = चांगले आरोग्य<br />
+                  हा अनुभव तुम्हाला मदत करेल:
+                </p>
               </div>
-            </div>
-            <div className="hour-box">
-              <div className="hour-ring">
-                <span className="hr-num">1</span>
-                <span className="hr-lbl">HOUR</span>
+              <div className="ch-row-2">
+                <img src={healthcareImg} alt="Healthcare" style={{ width: '48px', height: '48px', objectFit: 'contain', flexShrink: 0 }} />
+                <p>
+                  एका सुंदर ऊर्जादायी आरोग्यमय जीवन प्रवासासाठी व
+                  जीवनात सकारात्मक बदलाच्या आनंद अनुभवण्यासाठी
+                </p>
               </div>
-              <p>
-                स्वत:साठी फक्त 1 तास द्या...<br />
-                कारण शांत मन = चांगले आरोग्य<br />
-                हा अनुभव तुम्हाला मदत करेल:
-              </p>
-            </div>
-            <div className="purpose-box">
-              <img src={healthcareImg} alt="Healthcare" style={{ width: '48px', height: '48px', objectFit: 'contain' }} />
-              <p>
-                एका सुंदर ऊर्जादायी आरोग्यमय जीवन प्रवासासाठी व
-                जीवनात सकारात्मक बदलाच्या आनंद अनुभवण्यासाठी
-              </p>
             </div>
           </div>
 
@@ -407,6 +404,7 @@ function S4() {
     'Energy आणि उत्साह कमी जाणवतो',
     'Confidence कमी वाटतो',
     'Negative thoughts येतात',
+    'पोटाचा पचनाच्या तक्रारी',
   ]
   return (
     <section className="s4" id="s4">
@@ -485,7 +483,7 @@ function S4() {
               </div>
               <div style={{ flex: 1, paddingRight: '8px', overflow: 'hidden' }}>
                 <p style={{ fontWeight: 800, fontSize: 'clamp(0.85rem, 4vw, 1.05rem)', color: '#16361a', margin: 0, lineHeight: 1.5, textAlign: 'center' }}>
-                  <span style={{ whiteSpace: 'nowrap' }}>हा अनुभव एकदा घेतलात तर बघा,</span><br />
+                  <span style={{ whiteSpace: 'nowrap' }}>हा अनुभव एकदा घेऊन तर बघा,</span><br />
                   <span style={{ whiteSpace: 'nowrap' }}>तो पण अगदी मोफत.</span>
                 </p>
               </div>
@@ -538,6 +536,9 @@ function S5() {
           <h2 className="confused-title fu">
             तुमचे मन सतत विचारांनी भरलेले व confused आहे का ?
           </h2>
+          <h3 className="confused-sub fu" style={{ transitionDelay: '40ms' }}>
+            पोटाच्या पचनाच्या समस्या जाणवत आहेत का?
+          </h3>
 
           <div className="people-row fu" style={{ transitionDelay: '80ms' }}>
             {people.map((p, i) => (
@@ -564,7 +565,7 @@ function S5() {
                 <path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"></path>
               </svg>
             </div>
-            <p>फक्त स्वत:साठी एक तास द्या<br />आणि जॉईन करा</p>
+            <p>फक्त स्वत:साठी दोन तास द्या<br />आणि जॉईन करा</p>
           </div>
 
           <div className="workshop-box fu" style={{ transitionDelay: '180ms' }}>
@@ -578,12 +579,16 @@ function S5() {
             <div className="wk-sub">
               <span>🌿</span> Self healing energy Activation <span>🌿</span>
             </div>
+            <p className="wk-sub-marathi">शरीरातील नैसर्गिक उपचार शक्ती ऍक्टिवेशन</p>
             <p className="wk-aani"><span>आणि</span></p>
             <div className="wk-guided">
               <div className="wk-guided-icon">
                 <img src={masteryImg} alt="Guided Meditation" style={{ width: '24px', height: '24px', objectFit: 'contain', filter: 'brightness(0) invert(1)' }} />
               </div>
-              <p>Special Guided&nbsp;Healing<br />Meditation Session</p>
+              <div>
+                <p>Special Guided&nbsp;Healing<br />Meditation Session</p>
+                <p style={{ fontSize: '0.85rem', color: '#162808', marginTop: '4px', fontWeight: 700 }}>मार्गदर्शीत विशेष ध्यन सत्र</p>
+              </div>
             </div>
             <div className="benefit-cols">
               {bcols.map((b, i) => (
@@ -626,7 +631,7 @@ function Footer() {
               <strong style={{ fontSize: '.92rem', color: '#fff' }}>Dr. Akash Dongale BNYS</strong>
             </div>
             <p>
-              Naturopathy &amp; Holistic Health Consultant. स्वत:साठी फक्त 1 तास द्या —
+              Naturopathy &amp; Holistic Health Consultant. स्वत:साठी फक्त 2 तास द्या —
               कारण शांत मन = चांगले आरोग्य.
             </p>
           </div>
@@ -640,7 +645,7 @@ function Footer() {
           </div>
           <div className="footer-col">
             <h4>Connect</h4>
-            <a href="https://wa.me/919999999999" id="f-wa">WhatsApp Group</a>
+            <a href="https://chat.whatsapp.com/HZS1AqCN3SwIRJRCVajHZ6?s=cl&p=a&ilr=4" target="_blank" rel="noopener noreferrer" id="f-wa">WhatsApp Group</a>
             <a href="#s5" id="f-reg">Register Free</a>
           </div>
         </div>
@@ -669,7 +674,7 @@ export default function App() {
       </main>
       {/* Floating WhatsApp — mobile only */}
       <div className="float-wa">
-        <a href="https://wa.me/919999999999" id="float-wa-btn" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}>
+        <a href="https://chat.whatsapp.com/HZS1AqCN3SwIRJRCVajHZ6?s=cl&p=a&ilr=4" target="_blank" rel="noopener noreferrer" id="float-wa-btn" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '8px' }}>
           <img src={whatsappImg} alt="WhatsApp" style={{ width: '22px', height: '22px', objectFit: 'contain', filter: 'brightness(0) invert(1)' }} />
           Join Free Workshop Group
         </a>
