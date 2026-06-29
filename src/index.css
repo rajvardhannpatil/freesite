@@ -1809,9 +1809,47 @@ body {
 }
 
 /* ═══════════════════════════════
+   RUNNING LINE
+═══════════════════════════════ */
+.running-line {
+  background: linear-gradient(90deg, var(--or), var(--orl));
+  color: #fff;
+  padding: 12px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  box-shadow: inset 0 2px 8px rgba(0,0,0,0.1);
+  display: block;
+  width: 100%;
+}
+
+.running-track {
+  display: inline-block;
+  white-space: nowrap;
+  animation: marquee 35s linear infinite;
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 1.5px;
+}
+
+.running-track span {
+  padding-right: 30px;
+  display: inline-block;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ═══════════════════════════════
    RESPONSIVE
 ═══════════════════════════════ */
 @media (max-width: 900px) {
+  
+  body {
+    padding-bottom: 90px;
+  }
 
   .s1-grid,
   .s2-grid,

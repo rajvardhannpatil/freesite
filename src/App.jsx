@@ -206,13 +206,13 @@ function S2() {
                   <div className="srow-icon-wrap">
                     <img src={calImg} alt="Date" />
                   </div>
-                  <span className="srow-text">Date:</span>
+                  <span className="srow-text">Date: <span style={{ color: 'var(--or)' }}>6 July 2026</span></span>
                 </div>
                 <div className="srow">
                   <div className="srow-icon-wrap">
                     <img src={clockImg} alt="Time" />
                   </div>
-                  <span className="srow-text">Time:</span>
+                  <span className="srow-text">Time: <span style={{ color: 'var(--or)' }}>8 to 10 PM</span></span>
                 </div>
                 <div className="srow">
                   <div className="srow-icon-wrap">
@@ -234,8 +234,8 @@ function S2() {
                 </svg>
               </div>
               <p>
-                <span className="sparkle">✨</span>
                 आजची Special Invitation offer
+                <span className="sparkle">✨</span>
               </p>
             </div>
 
@@ -658,6 +658,27 @@ function Footer() {
 }
 
 /* ═══════════════════════════════════════════
+   RUNNING LINE COMPONENT
+═══════════════════════════════════════════ */
+function RunningLine() {
+  const text = "Limited Time Free joining • Limited seats available •";
+  return (
+    <div className="running-line">
+      <div className="running-track">
+        <span>✨ {text}</span>
+        <span>✨ {text}</span>
+        <span>✨ {text}</span>
+        <span>✨ {text}</span>
+        <span>✨ {text}</span>
+        <span>✨ {text}</span>
+        <span>✨ {text}</span>
+        <span>✨ {text}</span>
+      </div>
+    </div>
+  );
+}
+
+/* ═══════════════════════════════════════════
    APP ROOT
 ═══════════════════════════════════════════ */
 export default function App() {
@@ -667,10 +688,15 @@ export default function App() {
       <Navbar />
       <main>
         <S5 />
+        <RunningLine />
         <S4 />
+        <RunningLine />
         <S3 />
+        <RunningLine />
         <S2 />
+        <RunningLine />
         <S1 />
+        <RunningLine />
       </main>
       {/* Floating WhatsApp — mobile only */}
       <div className="float-wa">
