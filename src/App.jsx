@@ -145,7 +145,16 @@ function S1() {
             </div>
             <div className="join-cta-row">
               <div className="orange-check"><img src={checkImg} alt="Check" style={{ width: '22px', height: '22px', objectFit: 'contain', filter: 'brightness(0) invert(1)' }} /></div>
-              <p>खाली क्लिक करा व फ्री वर्कशॉपचा अधिकृत WhatsApp group join करा.</p>
+              <p>हा Great workshop joining साठी खालील join now वरती click करा आणि सहभागी व्हा</p>
+            </div>
+
+            <div style={{ padding: '0 10px', marginBottom: '24px' }}>
+              <a href="https://chat.whatsapp.com/HZS1AqCN3SwIRJRCVajHZ6?s=cl&p=a&ilr=4" target="_blank" rel="noopener noreferrer" className="btn-wa">
+                <div className="wa-circle">
+                  <img src={whatsappImg} alt="WhatsApp" style={{ width: '22px', height: '22px', objectFit: 'contain', filter: 'brightness(0) invert(1)' }} />
+                </div>
+                Join Now
+              </a>
             </div>
 
             <div className="thankyou">thank you</div>
@@ -178,13 +187,16 @@ function S2() {
               <span className="doc-leaf right">🌿</span>
             </div>
             <div className="guidance-lbl">
-              <span className="guidance-icon">👥</span> मार्गदर्शन -
+              <span className="guidance-icon"></span> Conducted By
             </div>
             <h2 className="doc-name">Dr. Akash Dongale BNYS</h2>
             <p className="doc-title">
               Naturopathy &amp; Holistic Health Consultant,<br />
               Integrate wellness coach.
             </p>
+            <div className="doc-contact">
+              Contact - 📞9307631817, healholiswellness@gmail.com
+            </div>
             <div className="doc-mission">
               <div className="doc-mission-icon-wrap">
                 <img src={betterHealthImg} alt="Better Health" className="doc-mission-icon" />
@@ -396,15 +408,15 @@ function S3() {
 ═══════════════════════════════════════════ */
 function S4() {
   const symptoms = [
-    'झोप नीट होत नाही',
-    'सतत विचार सुरू असतात',
-    'मन शांत राहत नाही',
-    'छोट्या गोष्टींचा ताण, चिंता होते',
-    'मन अस्वस्थ आणि बेचैन वाटते',
-    'Energy आणि उत्साह कमी जाणवतो',
-    'Confidence कमी वाटतो',
-    'Negative thoughts येतात',
-    'पोटाचा पचनाच्या तक्रारी',
+    <><span style={{ fontWeight: 700 }}>Disturbed sleep, Insomina</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(झोपेच्या तक्रारी जाणवतात)</span></>,
+    <><span style={{ fontWeight: 700 }}>Overthinking</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(सतत अति विचार येतात)</span></>,
+    <><span style={{ fontWeight: 700 }}>Restlessness</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(मन शांत राहत नाही)</span></>,
+    <><span style={{ fontWeight: 700 }}>Stress, Anxiety</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(ताण- तणाव अति चिंता होते)</span></>,
+    <><span style={{ fontWeight: 700 }}>Irritation, Feeling uneasy</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(मन अस्वस्थ व बेचैन, चिडचिड)</span></>,
+    <><span style={{ fontWeight: 700 }}>Low energy, loss interest</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(अचानक थकवा उत्साह न वाटणे)</span></>,
+    <><span style={{ fontWeight: 700 }}>Indigestion, Constipation</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(पोटाच्या समस्या, acidity, gas)</span></>,
+    <><span style={{ fontWeight: 700 }}>Low confidence, motivation</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(आत्मविश्वास, प्रेरणा कमी होणे)</span></>,
+    <><span style={{ fontWeight: 700 }}>Negative thoughts</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(नकोते नकारात्मक विचार येतात)</span></>
   ]
   return (
     <section className="s4" id="s4">
@@ -449,9 +461,7 @@ function S4() {
             </div>
             <div className="heal-box" style={{ padding: '16px 14px', background: '#fdfceb', borderRadius: '14px', border: '1.5px solid #eae2b5', textAlign: 'center', overflow: 'hidden', marginBottom: '14px' }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '4px', marginBottom: '16px', flexWrap: 'wrap' }}>
-                <span style={{ fontSize: '1.1rem', color: '#7ba643' }}>🌿</span>
                 <p style={{ fontWeight: 800, fontSize: 'clamp(0.75rem, 4.2vw, 1.1rem)', color: '#162808', margin: 0 }}>मनाला शांत करण्यासाठी आणि स्वत:च्या</p>
-                <span style={{ fontSize: '1.1rem', color: '#7ba643', transform: 'scaleX(-1)' }}>🌿</span>
               </div>
 
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '6px', marginBottom: '16px' }}>
@@ -577,7 +587,7 @@ function S5() {
             </div>
             <p className="wk-main">POWERFUL WORKSHOP ON</p>
             <div className="wk-sub">
-              <span>🌿</span> Self healing energy Activation <span>🌿</span>
+              Self healing energy Activation
             </div>
             <p className="wk-sub-marathi">शरीरातील नैसर्गिक उपचार शक्ती ऍक्टिवेशन</p>
             <p className="wk-aani"><span>आणि</span></p>
