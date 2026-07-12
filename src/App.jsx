@@ -218,7 +218,7 @@ function S2() {
                   <div className="srow-icon-wrap">
                     <img src={calImg} alt="Date" />
                   </div>
-                  <span className="srow-text">Date: <span style={{ color: 'var(--or)' }}>6 July 2026</span></span>
+                  <span className="srow-text">Date: <span style={{ color: 'var(--or)' }}>18 July 2026</span></span>
                 </div>
                 <div className="srow">
                   <div className="srow-icon-wrap">
@@ -408,15 +408,15 @@ function S3() {
 ═══════════════════════════════════════════ */
 function S4() {
   const symptoms = [
-    <><span style={{ fontWeight: 700 }}>Disturbed sleep, Insomina</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(झोपेच्या तक्रारी जाणवतात)</span></>,
-    <><span style={{ fontWeight: 700 }}>Overthinking</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(सतत अति विचार येतात)</span></>,
-    <><span style={{ fontWeight: 700 }}>Restlessness</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(मन शांत राहत नाही)</span></>,
-    <><span style={{ fontWeight: 700 }}>Stress, Anxiety</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(ताण- तणाव अति चिंता होते)</span></>,
-    <><span style={{ fontWeight: 700 }}>Irritation, Feeling uneasy</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(मन अस्वस्थ व बेचैन, चिडचिड)</span></>,
-    <><span style={{ fontWeight: 700 }}>Low energy, loss interest</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(अचानक थकवा उत्साह न वाटणे)</span></>,
-    <><span style={{ fontWeight: 700 }}>Indigestion, Constipation</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(पोटाच्या समस्या, acidity, gas)</span></>,
-    <><span style={{ fontWeight: 700 }}>Low confidence, motivation</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(आत्मविश्वास, प्रेरणा कमी होणे)</span></>,
-    <><span style={{ fontWeight: 700 }}>Negative thoughts</span><br/><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(नकोते नकारात्मक विचार येतात)</span></>
+    <><span style={{ fontWeight: 700 }}>Disturbed sleep, Insomina</span><br /><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(झोपेच्या तक्रारी जाणवतात)</span></>,
+    <><span style={{ fontWeight: 700 }}>Overthinking</span><br /><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(सतत अति विचार येतात)</span></>,
+    <><span style={{ fontWeight: 700 }}>Restlessness</span><br /><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(मन शांत राहत नाही)</span></>,
+    <><span style={{ fontWeight: 700 }}>Stress, Anxiety</span><br /><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(ताण- तणाव अति चिंता होते)</span></>,
+    <><span style={{ fontWeight: 700 }}>Irritation, Feeling uneasy</span><br /><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(मन अस्वस्थ व बेचैन, चिडचिड)</span></>,
+    <><span style={{ fontWeight: 700 }}>Low energy, loss interest</span><br /><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(अचानक थकवा उत्साह न वाटणे)</span></>,
+    <><span style={{ fontWeight: 700 }}>Indigestion, Constipation</span><br /><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(पोटाच्या समस्या, acidity, gas)</span></>,
+    <><span style={{ fontWeight: 700 }}>Low confidence, motivation</span><br /><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(आत्मविश्वास, प्रेरणा कमी होणे)</span></>,
+    <><span style={{ fontWeight: 700 }}>Negative thoughts</span><br /><span style={{ fontSize: '0.85em', opacity: 0.85 }}>(नकोते नकारात्मक विचार येतात)</span></>
   ]
   return (
     <section className="s4" id="s4">
