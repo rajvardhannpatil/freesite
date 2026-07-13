@@ -218,7 +218,7 @@ function S2() {
                   <div className="srow-icon-wrap">
                     <img src={calImg} alt="Date" />
                   </div>
-                  <span className="srow-text">Date:<span style={{ color: 'var(--or)' }}>18 July 2026</span></span>
+                  <span className="srow-text">Date: <span style={{ color: 'var(--or)' }}>18 July 2026</span></span>
                 </div>
                 <div className="srow">
                   <div className="srow-icon-wrap">
